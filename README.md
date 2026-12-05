@@ -284,7 +284,7 @@ It provides practical experience with password analysis, regular expressions, en
 
 ## 👨‍💻 Author
 
-**Name:** Your Name
+**Name:** mulatie maralem
 
 **Project Name:** Password Strength Analyzer and Secure Password Generator
 
